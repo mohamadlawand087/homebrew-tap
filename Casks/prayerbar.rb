@@ -1,6 +1,6 @@
 cask "prayerbar" do
-  version "2.1.0"
-  sha256 "43adc9ca7b2249956d46e71b5f2f868a0ec2350b3c7c25b249061df719527c28"
+  version "2.2.0"
+  sha256 "afc8630ece839f975317888374933f88d086bebc744f112a6601cd39c9f6f009"
 
   url "https://github.com/mohamadlawand087/Mac-prayer/releases/download/v#{version}/PrayerBar-#{version}.zip"
   name "PrayerBar"
